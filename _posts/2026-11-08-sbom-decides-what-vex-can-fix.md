@@ -182,6 +182,6 @@ If you scan:
 
 **Limits.** One CVE, one ecosystem (PyPI plus Ubuntu's debs), one Ubuntu release, one version of each tool, CycloneDX SBOMs, and OpenVEX statements with the package as the product. The counts describe our setup, not error rates.
 
-**Code and data.** Scripts, SBOMs, VEX statements, probes and raw Grype and Trivy output are in [JK-code505/sbom-install-sources-vex](https://github.com/JK-code505/sbom-install-sources-vex). To check our verdicts without a rebuild, extract the two `out/scans-*.tar.xz` archives in the repository's root folder and run `python3 -I tools/validate.py`. A full rerun (`python3 -I run.py`) needs Linux with podman, network access and about 5 GB of freshly downloaded vulnerability databases, so its verdicts can differ from ours.
+**Code and data.** Scripts, SBOMs, VEX statements, probes and raw Grype and Trivy output are in [qcri/sbom-install-sources-vex](https://github.com/qcri/sbom-install-sources-vex). To check our verdicts without a rebuild, extract the two `out/scans-*.tar.xz` archives in the repository's root folder and run `python3 -I tools/validate.py`. A full rerun (`python3 -I run.py`) needs Linux with podman, network access and about 5 GB of freshly downloaded vulnerability databases, so its verdicts can differ from ours.
 
 > Part of the [Agentic AI Security](https://cs.qcri.org/agentic_-ai_security/) research project.
