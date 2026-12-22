@@ -4,7 +4,7 @@
 // bottom edge to show there is more below.
 .news .table-responsive.news-scroll {
   scrollbar-width: thin;
-  scrollbar-color: var(--global-divider-color) transparent;
+  scrollbar-color: var(--global-text-color-light) transparent;
   padding-right: 0.25rem;
 
   &::-webkit-scrollbar {
@@ -12,7 +12,7 @@
   }
 
   &::-webkit-scrollbar-thumb {
-    background: var(--global-divider-color);
+    background: var(--global-text-color-light);
     border-radius: 4px;
   }
 
