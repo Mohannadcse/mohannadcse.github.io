@@ -1,10 +1,14 @@
 <div class="news">
   {% if site.news != blank %}
     {% assign news_size = site.news | size %}
+    {% assign scroll_box = false %}
+    {% if include.limit and page.announcements.scrollable and news_size > 3 %}
+      {% assign scroll_box = true %}
+    {% endif %}
     <div
-      class="table-responsive"
-      {% if include.limit and page.announcements.scrollable and news_size > 3 %}
-        style="max-height: 60vw"
+      class="table-responsive{% if scroll_box %} news-scroll{% endif %}"
+      {% if scroll_box %}
+        style="max-height: {{ page.announcements.max_height | default: '60vw' }}"
       {% endif %}
     >
       <table class="table table-sm table-borderless">

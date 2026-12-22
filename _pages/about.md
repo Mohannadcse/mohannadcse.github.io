@@ -16,7 +16,7 @@ social: false
 announcements:
   enabled: true
   scrollable: true
-  limit: 10
+  max_height: 26rem
 
 latest_posts:
   enabled: true

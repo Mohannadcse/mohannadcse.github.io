@@ -1,0 +1,28 @@
+// Home-page news box: every item is listed and the box scrolls (see
+// `announcements.max_height` in _pages/about.md). macOS hides overlay
+// scrollbars until you scroll, so keep a thin one visible and fade the
+// bottom edge to show there is more below.
+.news .table-responsive.news-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--global-divider-color) transparent;
+  padding-right: 0.25rem;
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: var(--global-divider-color);
+    border-radius: 4px;
+  }
+
+  &::after {
+    content: "";
+    display: block;
+    position: sticky;
+    bottom: 0;
+    height: 2rem;
+    background: linear-gradient(to bottom, transparent, var(--global-bg-color));
+    pointer-events: none;
+  }
+}
